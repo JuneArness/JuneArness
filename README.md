@@ -1,88 +1,66 @@
-# Stephen Parks Jr
-### Technical Support Specialist | Solutions Engineer | Full-Stack Developer
+<div align="center">
 
-Founder of SAP Development Solutions delivering custom web applications, eCommerce platforms, and client systems with 100% client satisfaction.
+# Stephen Arness Parks Jr.
+### Founder · Developer · Builder
 
-I specialize in building and supporting production-ready systems — combining technical troubleshooting with customer-focused execution.
+**Founder of SAP Development Solutions, LLC**
 
----
+I build websites, web applications, business tools and digital experiences for organizations, entrepreneurs and creators.
 
-## 🔎 What I Do
+[Portfolio](https://junearness.github.io/) · [SAP Development Solutions](https://junearness.github.io/sap-development-solutions/) · [LinkedIn](https://www.linkedin.com/in/stephen-parks-jr) · [Email](mailto:sapdevelopmentsolutions@gmail.com)
 
-- Technical Troubleshooting & Root Cause Analysis
-- Customer Support & Client Implementation
-- Full-Stack Web Application Development
-- eCommerce & POS System Deployment
-- SaaS-Style Onboarding & Post-Launch Support
-- System Documentation & Remote Support
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## What I build
 
-### 🔹 SAP Development Solutions
-Custom web and application development company.
-- Full lifecycle deployment
-- Ongoing client support
-- Production-ready systems
+- **Websites:** responsive business, organization, creator and community websites.
+- **Web applications:** interactive tools, portals, dashboards and browser-based experiences.
+- **Business technology:** digital workflows, e-commerce experiences and operational tools.
+- **Creative platforms:** artist, entertainment, media and community-focused websites.
+- **Technical operations:** troubleshooting, deployment support, documentation and website recovery coordination.
 
-🔗 https://sap-digital-solutions-1fd603d2.base44.app/home
+## Selected work
 
----
+| Project | What it is | Links |
+|---|---|---|
+| SAP Development Solutions | Company website and digital services portfolio | [Website](https://junearness.github.io/sap-development-solutions/) · [Code](https://github.com/JuneArness/sap-development-solutions) |
+| REC 517 | Multi-sport recreation and training website | [Live site](https://junearness.github.io/rec-517/) · [Code](https://github.com/JuneArness/rec-517) |
+| June Arness Official | Artist website and music platform | [Live site](https://junearness.github.io/June-Arness-The-Artist/) · [Code](https://github.com/JuneArness/June-Arness-The-Artist) |
+| Mel’s Dress Up Studio | Interactive browser-based game | [Live site](https://junearness.github.io/mel-dress-up/) · [Code](https://github.com/JuneArness/mel-dress-up) |
+| Charlie’s Chairs | Business website and digital presence | [Live site](https://junearness.github.io/Charlie-S-Chairs/) · [Code](https://github.com/JuneArness/Charlie-S-Chairs) |
+| Pangea Shores | Business consulting website | [Code](https://github.com/JuneArness/Pangea-Shores) |
+| PSP Entertainment | Independent record-label website | [Code](https://github.com/JuneArness/PSP-Entertainment) |
+| G Rap Community Hub | Podcast and community website | [Code](https://github.com/JuneArness/Grap-Community-Hub) |
+| Iron God Fitness & Nutrition | Fitness website and client-portal project | [Code](https://github.com/JuneArness/iron-god-fitness) |
+| A MAE Zing Deals | Online store project | [Code](https://github.com/JuneArness/A-MAE-ZING-Deals) |
+| #ChooseHappiness | Wellness education and peer-support project | [Code](https://github.com/JuneArness/ChooseHappiness) |
+| Hood 2 Hood Rydas | Community car-club website | [Code](https://github.com/JuneArness/hood-2-hood) |
 
-### 🔹 What's Poppin!
-Event discovery web application.
-- Structured backend logic
-- UI/UX focused design
-- Live deployment
+*Live-site links are provided where a public deployment is available. Other entries link to their project repositories.*
 
-🔗 https://whats-poppin-33ab82ce.base44.app/
+## Technology & tools
 
----
+`HTML5` · `CSS3` · `JavaScript` · `Python` · `SQL` · `Git` · `GitHub` · `GitHub Pages` · `REST APIs` · `Responsive UI`
 
-### 🔹 Cars 4 Sale
-Marketplace application.
-- Database-driven listings
-- Scalable structure
-- Clean user interface
+## How I approach projects
 
-🔗 https://crs4-sle-ed5939de.base44.app/
+1. Understand the audience, goals and requirements.
+2. Select a practical structure and technology.
+3. Build and test the experience across devices.
+4. Document the project and prepare it for handoff and ongoing updates.
 
----
+## Connect
 
-### 🔹 WLM Cyber Mall
-eCommerce + POS system implementation for retail client.
-- Live operational environment
-- Deployment + troubleshooting
-- Client onboarding
+For project inquiries, contact **SAP Development Solutions, LLC**:
 
-🔗 https://andrecontrolacct.wixsite.com/wlm-cyber-mall
-
----
-
-## 🛠 Technical Stack
-
-- Python
-- JavaScript
-- HTML5
-- CSS3
-- SQL
-- REST-style architecture
-- UI/UX design principles
-- Version control (Git)
+- Email: [sapdevelopmentsolutions@gmail.com](mailto:sapdevelopmentsolutions@gmail.com)
+- Portfolio: [junearness.github.io](https://junearness.github.io/)
+- LinkedIn: [Stephen Parks Jr.](https://www.linkedin.com/in/stephen-parks-jr)
 
 ---
 
-## 🎯 Currently Seeking
-
-Remote Technical Support  
-Customer Support  
-Customer Success  
-Solutions Engineer  
-
----
-
-## 📫 Contact
-
-LinkedIn: https://www.linkedin.com/in/stephen-parks-jr  
-Portfolio: https://junearness.github.io/
+<div align="center">
+<sub>Building practical digital solutions through SAP Development Solutions, LLC.</sub>
+</div>
